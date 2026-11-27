@@ -12,7 +12,7 @@
   <patient id="P-102" status="stable">
     <name>Katniss Everdeen</name>
     <ward>General</ward>
-    <condition>Cold &amp Cough</condition>
+    <condition>Cold &amp; Cough</condition>
     <observation code="TEMP" unit="C">37.0</observation>
   </patient>
 

@@ -9,6 +9,12 @@
 
   <!-- TODO 1: Add patient P-102 with status="stable". -->
   <!-- Include name, ward, condition, and one observation. -->
+  <patient id="P-102" status="stable">
+    <name>Katniss Everdeen</name>
+    <ward>General</ward>
+    <condition>Cold &amp Cough</condition>
+    <observation code="TEMP" unit="C">37.0</observation>
+  </patient>
 
   <!-- TODO 2: In one condition, use &amp; to display an ampersand safely. -->
 </clinic>
